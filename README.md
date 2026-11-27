@@ -11,9 +11,9 @@ During my Summer 2026 Data Analyst internship at **IDX Exchange**, I worked with
 ---
 
 ## Tech Stack & Tools
-* **Languages:** Python (Pandas, NumPy), SQL
+* **Languages and Libraries:** Python (Pandas, NumPy), SQL
 * **Visualization:** Tableau Public
-* **Collaboration & Version Control:** Git, GitHub, Slack
+* **Collaboration:** Git, GitHub, Slack
 
 ---
 
